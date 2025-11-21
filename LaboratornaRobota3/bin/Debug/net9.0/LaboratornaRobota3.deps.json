@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "LaboratornaRobota3/1.0.0": {
+        "runtime": {
+          "LaboratornaRobota3.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "LaboratornaRobota3/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
